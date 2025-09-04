@@ -10,6 +10,11 @@ BetterSEO is an enhanced SEO plugin for GetSimple CMS. It provides advanced cont
 
 * Activate the plugin via Plugins > BetterSEO in your admin panel.
 
+* In your theme's header, replace:
+`<?php get_header(); ?>`
+with:
+`<?php get_seoheader(); ?>`
+
 <img width="900" height="1286" alt="image" src="https://github.com/user-attachments/assets/bddf3d1d-33de-491c-ac9f-a0dd7b4888c8" />
 
 ### 📋 Output Example
